@@ -57,8 +57,11 @@ Tool for adjusting KDE debug settings
 %{_datadir}/qlogging-categories6/kde.renamecategories
 %{_bindir}/kdebugsettings
 %{_datadir}/applications/org.kde.kdebugsettings.desktop
+%{_datadir}/applications/kcm_debugsettings.desktop
 %{_datadir}/metainfo/org.kde.kdebugsettings.appdata.xml
 %{_datadir}/kdebugsettings
+%{_iconsdir}/hicolor/*/apps/kdebugsettings.*
+%{_qtdir}/plugins/plasma/kcms/systemsettings/kcm_debugsettings.so
 # No need to build a separate lib package because this is internal.
 # No headers shipped, so it won't be used by anything else.
 %{_libdir}/libkdebugsettings.so*
